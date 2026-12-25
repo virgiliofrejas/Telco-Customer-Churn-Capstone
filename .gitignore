@@ -19,3 +19,6 @@ data/*.csv
 
 # Local secrets
 .env
+
+# Ignore Microsoft Office temporary files
+~$*
